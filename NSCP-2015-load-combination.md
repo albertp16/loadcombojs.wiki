@@ -19,9 +19,14 @@ from Section 203.3
 
 * 1.4(D + F) 
 * 1.2(D + F + T) + 1.6(L + H) + 0.5(Lr or R) 
-* 1.2D + 1.6(Lr or R) + (f1L or 0.5W)
+* 1.2D + 1.6(Lr or R) + (f1*L or 0.5W)
 * 1.2D + 1.0W + f1L + 0.5(Lr or R)
 * 1.2D + 1.0E + f1L 
 * 0.9D + 1.0W + 1.6H
 * 0.9D + 1.0E + 1.6H
+
+where: 
+
+* f1 = 1.0, for floor in places of public assembly, for live loads in excess of 4.8kpa, and for garage live load, or 
+* f1 = 0.5, for other live loads.
 
