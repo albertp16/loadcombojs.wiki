@@ -1,12 +1,8 @@
-## Symbol and Notations
-
-D = Dead load
-E = Earthquake load
-F = load due fluids with well-defined pressures and maximum heights
-H = load due to lateral pressure of soil and water in soil.
-L = live load, except roof live load, including any permitted live load reduction
-Lr = roof live load
-P = ponding load
-R = rain load on the undeflected roof
-T = self-straining force
-W = load due to wind pressure
+## Reference code
+American Society of Civil Engineers (ASCE) 7-10
+American Society of Civil Engineers (ASCE) 7-16
+American Concrete Institute (ACI) 318-14
+American Concrete Institute (ACI) 318-19
+Canadian Standards Association (CSA) A23
+Eurocode (EN)
+National Structural Code of the Philippines (NSCP) 2015
