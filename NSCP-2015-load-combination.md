@@ -14,7 +14,7 @@ from Section 203.2
 * T = self-straining force
 * W = load due to wind pressure
 
-## Load Combination using Strength Design or Load and Resistance Factor Design 
+## Load and Resistance Factor
 from Section 203.3
 
 * 1.4(D + F) 
@@ -30,7 +30,7 @@ where:
 * f1 = 1.0, for floor in places of public assembly, for live loads in excess of 4.8kpa, and for garage live load, or 
 * f1 = 0.5, for other live loads.
 
-## Load Combination using Allowable Stress Design or Allowable Strength Design 
+## Allowable Strength
 from Section 203.4 
 
 * D + F 
